@@ -2,7 +2,7 @@
 
 **你的角色是验收者，不是开发者。** 目标只有：下载仓库、启动、运行测试、核对接口、给出「通过 / 不通过」结论。不要修改仓库里的任何文件，不要修 bug，不要提交代码，不要新增功能。发现问题只报告证据。
 
-仓库只包含 Python 库，**不包含 C++ 单文件版**；看到 `.cpp` 文件应视为异常。
+仓库只包含 Python 库。
 
 ## 1. 下载
 
@@ -209,7 +209,7 @@ print("interface smoke OK")
 
 只有下面全部满足，才写「通过」：
 
-1. clone 成功，仓库有 README/AGENT/mygraph/tests，且没有 `.cpp` 文件；
+1. clone 成功，仓库有 README/AGENT/mygraph/tests，文件清单与 README 的文件表一致；
 2. `python3 --version` 满足 3.10+；
 3. unittest 输出包含 `Ran 318 tests` 和 `OK`，退出码 0；
 4. `demo.py` 退出码 0、无 traceback；
@@ -244,4 +244,3 @@ print("interface smoke OK")
 - `flow_matching()`、`hungarian()`：只对二分图有意义。
 - `components()`：返回每个分量的最小顶点名（不是全部顶点），并且会 `print` 两行。
 - `bipartite_matching()`：非二分图返回 `None`；`maximum_matching_edges()`：返回边列表，不是子图。
-- 仓库不含 C++ 版，验收时不需要编译 C++。
